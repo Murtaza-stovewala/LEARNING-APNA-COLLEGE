@@ -1,0 +1,22 @@
+* {
+    color:blue
+}
+H1 {
+    color: black;
+}
+P {
+    color: rgb(107, 240, 107);
+}
+button {
+    color: rgb(12, 224, 12);
+    background-color: GREY;
+}
+body {
+    background-color: #a4bd73;
+} 
+header {
+    background-color: #55a4a6;
+}
+main {
+    background-color: #ffffff;
+}

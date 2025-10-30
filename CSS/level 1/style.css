@@ -1,0 +1,102 @@
+*{ /* for set full code color use star (*) */
+    color: black;
+}
+h1 {
+    color: green;
+}
+#heading1 {
+    color: red;
+}
+#heading2 {
+    color: chocolate;
+}
+.goat {
+    color: magenta;
+}
+button {
+    background-color: aquamarine;
+}
+/* for id use (#) for class use(.) class is used for more than one & id is used for only one */
+/*...............................................................................................................................................................................................................................................................................................................................................................................................................*/
+/*text-align:left/right/center */
+#p {
+    text-align: center;
+}
+#h1 {
+    text-align: center;
+    text-decoration: blue wavy underline;
+}
+h1 {
+    text-align: right;
+    text-decoration: underline ;
+}
+#heading2,#head6{
+    text-align: center;
+    text-decoration: overline;
+}
+.goat {
+    text-align: left;
+    text-decoration: line-through;
+}
+a {
+    text-decoration: none;
+    color: blue;
+}
+
+/*...............................................................................................................................................................................................................................................................................................................................................................................................................*/
+/*font-weight:normal/bold/bolder/lighter
+  font-weight:100-900 
+  font-family:style*/
+  #head2 {
+    font-weight:normal;
+  }
+  #head3 {
+    font-weight: bold;
+  }
+  #head4 {
+    font-weight: 900;
+  }
+  #head5 {
+    font-weight: lighter;
+  }
+  #one {
+    font-family: cursive ;
+  }
+  #two {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+  #three {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  }
+/*...............................................................................................................................................................................................................................................................................................................................................................................................................*/
+/*units in CSS (absolute)
+  pixels(px) 96px=1inch
+  font-size:2px */
+#one {
+     font-size: 26px
+}
+#two {
+    font-size: 40px;
+}
+#three {
+    font-size: 16px;
+}
+#head6 {
+    font-size: 16px;
+}
+/*...............................................................................................................................................................................................................................................................................................................................................................................................................*/
+/*Text propreties
+1)line-height:2px,3,normal
+2)text-transform:uppercase/lowercase/capitalize/none */
+#one {
+    line-height: 10px;
+    text-transform: capitalize ;
+}
+#two {
+    line-height: normal;
+    text-transform: lowercase;
+}
+#three {
+    line-height: 40px;
+    text-transform: uppercase;
+}

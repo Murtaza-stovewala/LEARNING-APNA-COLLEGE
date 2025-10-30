@@ -1,0 +1,141 @@
+/*  UNITS IN CSS ( RELATIVE UNIT)
+%->
+EM-> 
+REM->
+*/
+/* 1: % UNIT-->size as relative to an element's parent
+WIDTH:33%
+MARGIN-LEFT:50% */
+#BOX1 {
+    height: 200px;
+    width: 200px;
+    background-color: green;
+  
+}
+#BOX2 {
+    height: 50%;
+    width: 30%;
+    background-color: yellow;
+   
+    margin-left:25% ;
+}
+#BOX3 {
+    background-color: aquamarine;
+}
+
+/* 2: Em UNIT-->related to font size of parent
+      "" ""  -->width,margin,height= it is related to font size of element it self
+FOR EXAMPLE
+IF FONT-SIZE: 2em; i.e. is 2 times of parent font size
+if Width: 5em; i.e. it is 5 times of its font size
+*/
+#BOX1 {
+    font-size: 10px;
+}
+
+#BOX2 {
+    font-size: 2em;
+    width: 5em;
+}
+
+/* 3: Rem(Root Em) UNIT-->Font size of root element
+ for example
+ width:5rem; i.e. 5 times root element defaulat size of root element is 16px */
+ #BOX3 {
+    width: 5rem;
+    height: 25%;
+    margin-left: 25%;
+    font-size: 1rem;
+    margin-top: 2em;
+ }
+/*------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+
+ /*position---> how element is positioned
+ position:static/relative/absolute/fixed
+           *static - default position (The top, right, bottom, left, and z-index properties have no effect)
+           *relative - element is relative to itself. (The top, right, bottom, left, and z-index will work)
+           *absolute - positioned relative to its clossest positioned (non static) ancestor (parent)
+           *fixed - positioned relative to browser. (removed from flow)
+           *sti                                  cky - positioned based on user's scroll position
+ */
+ .goat {
+    height: 100px;
+    width: 100px;
+    border: black solid;
+    margin: 1px;
+    background-color: aqua;
+    display: inline-block;
+ }
+ #tab1 {
+    position: static;
+ }
+ #tab2 {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    background-color: beige;
+ }
+#tab3 {
+    background-color: darkgray;
+    position: absolute;/*parent=body*/
+   left: 420px;
+   top: 400px;
+}
+#tab4 {
+    position: fixed;
+    right: 0px;
+    bottom: 0px;
+    width: 100%;
+    height: 5%;
+}
+#tab {
+    position: fixed;
+   top: 250px;
+   left: 300px ;
+
+}
+#tab5 {
+    position: sticky;/*parent=body*/
+    top: 0px;
+    left: 200px;
+ 
+}
+ /*------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/* Z-index-->It decides the stack level of elements
+z-index : auto (0)
+z-index : 1 / 2 / ...
+z-index : -1 / -2 / ...*/
+#tab2 {
+   z-index: 3;
+}
+#tab {
+    z-index: 1;
+}
+#tab5 {
+    z-index: 2;
+}
+/*------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*Background Image & Background Size--> Used to set an image as background
+background-image : url("image.jpeg");
+background-size : cover /contain/auto
+cover-->fit no empty image
+contain-->fit image visible can repeat
+auto--> default
+*/
+#pic1 {
+    background-image: url("webdevpic1.jpg");
+    background-size: cover;
+}
+#pic2 {
+    background-image: url("webdevpic2.jpg");
+    background-size: cover;
+}
+#pic3 {
+    background-image: url("webdevpic3.jpg");
+    background-size: cover;
+}
+#pic4 {
+    background-image: url("webdevpic4.jpg");
+    background-size: cover;
+}

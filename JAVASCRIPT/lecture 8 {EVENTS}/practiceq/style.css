@@ -1,0 +1,17 @@
+#btn{
+    height: 50px;
+    border-radius: 15%;
+    width: 100px;
+    text-transform: capitalize;
+    border: 1px solid wheat;
+    /* background-color: black;
+    color: azure; */
+}
+.dark{
+    background-color: black;
+    color: white;
+}
+.light{
+    background-color: white;
+    color: black;
+}

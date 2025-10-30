@@ -1,0 +1,10 @@
+let fullName=prompt("Enter your FullName Without Spaces");
+let length=fullName.length;
+let symbol="@";
+let userName=`${symbol}${fullName}${length}`;
+let userName2=symbol+fullName+length;
+let name=fullName.concat(length);
+let userName3=symbol.concat(name);
+console.log(userName);
+console.log(userName2);
+console.log(userName3);

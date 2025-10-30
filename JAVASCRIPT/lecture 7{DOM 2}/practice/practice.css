@@ -1,0 +1,9 @@
+.para{
+    text-decoration: dashed;
+    text-transform: uppercase;
+    color: bisque;
+}
+.newClass{
+    font-style: oblique;
+    background-color: blue;
+}

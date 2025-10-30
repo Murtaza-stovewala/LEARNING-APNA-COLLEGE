@@ -1,0 +1,160 @@
+ #pr1 {
+    text-align: center;
+    height: 50px;
+    width: 200px;
+    background-color: cadetblue;
+    border-width: 3px;
+    border-color: black;
+    border-style: dashed;
+    text-align: center;
+    border-radius: 50%;
+    
+}
+#pr2 {
+    height: 100px;
+    background-color: pink;
+    width: 100px;
+    border-width:2px;
+    border-style:solid;
+    border-color:brown;
+    text-align: center;
+}
+#pr3 {
+    border: 3px dotted black
+} 
+
+
+/*border*/
+/* boder
+border-width:2px;
+border-style:solod/dotted/dashed
+border-color:black:
+boder(shorthand): 2px solid black
+border-radius(round the corner):10px,50%*/
+ #div1, #div2, #div3 {
+    height: 100px;
+    width: 100px; 
+    background-color: pink;
+    border-width:2px;
+    border-style:solid;
+    border-color:brown;
+    text-align: left;
+    border-radius: 5px;
+ }
+
+/*padding*/
+ /* padding ->between content and border
+    padding-left
+    padding-right
+    padding-top
+    padding-bottom
+    padding (shorthand): 1px 2px 3px 4px
+            clockwise<- top/right/bottom/left;
+     */
+     #div1 {
+       padding: 25px;
+     }
+     #div2 {
+        padding-left: 25px;
+        padding-bottom: 25px;
+      }
+      #div3 {
+        padding: 10px 15px 20px 25px;
+      }
+
+
+    /*marg in*/
+    /* margin ->between two box i.e. one box morder to another box
+          margin-left
+          margin-right
+          margin-top
+          margin-bottom
+          margin (shorthand): 1px 2px 3px 4px
+          clockwise<- top/right/bottom/left; */
+       #div1 {
+       margin:25px;
+      }
+     #div2 {
+        margin-top: 10px;
+       margin-right: 10px;
+     }
+     #div3 {
+        margin: 10px 15px 20px 25px;
+     }
+
+
+
+     /* Display properties
+     dispaly: inline/block/inline-block/none*/
+     #div4{
+      background-color: bisque;
+      display: inline;
+     }
+     #pr5 {
+      display: block;
+     }
+     #box1 {
+      background-color: blue;
+     }
+     #box2 {
+      background-color: green;
+     }
+     #box3 {
+      background-color: red;
+      }
+      #box4 {
+         background-color: purple; 
+    }
+     .box {
+      height: 100px;
+      width: 100px;
+      margin: 25px;
+      padding: 25px;
+      display: inline-block;
+     }
+     #box3 {
+      display:none;
+     }
+     #box4
+     {
+      visibility: none;
+     }
+     /* DIFFERENCE BETWEEN DISPLAY:NONE & VISBLITY:NONE IS THAT 
+        IN DISPLAY NONE NO SPACE IS REMAIN
+        BUT IN VISBLITY NONE THE SPACE OF THE ELEMENT I PRESENT */
+        
+        
+
+
+   /* APLHA CHANNEL(A)*/
+   /* OPACITY (0 TO 1) Not Visible to Complete
+   *RGBA
+   color:rgba(255,0,0,0.5)
+   color:rgba(255,0,0,1)*/
+   #box5
+   {
+      height: 100px;
+      width: 100px;
+      margin: 25px;
+      padding: 25px;
+      display: inline-block;
+      background-color: rgba(255,0, 0, 0.5);
+   } 
+   #box6
+   {
+      height: 100px;
+      width: 100px;
+      margin: 25px;
+      padding: 25px;
+      display: inline-block;
+      background-color: rgba(0,255, 0, 0.5);
+   } 
+   #box7
+   {
+      height: 100px;
+      width: 100px;
+      margin: 25px;
+      padding: 25px;
+      display: inline-block;
+      background-color: rgba(0,0, 255, 0.5);
+   } 

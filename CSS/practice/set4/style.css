@@ -1,0 +1,90 @@
+header {
+    height: 60px;
+    background-color: #0f1111;
+    border: 3px solid #0f1111 ;
+} 
+
+#logo {
+    font-size: 25px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f08804;
+}
+.footer {
+    border: #0f1111 solid 2px;
+    height: 25px;
+    font-size: 25px;
+    margin-right: 200px;
+    text-decoration: none;
+    color: white;
+}
+#button2 {
+    background-color: #f08804;
+    color: white;
+    height: 25px;
+}
+#button1 {
+    color: black;
+    height: 25px;
+    
+}
+.contentarea {
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+    display: inline-block;
+   text-transform: capitalize;
+   font-weight: 600;
+   font-size: 20px;
+   color: #0f1111;
+}
+#div1 {
+    background-color:rgba(255,0, 0, 0.5) ;
+    border: black solid 5px;
+   
+    margin: 15px;
+    padding: 25px;
+    position: relative;
+    top: 100px;
+}
+#div2 {
+    background-color:rgba(0,255, 0, 0.5) ;
+    border: black dashed 5px;
+    margin: 100px;
+    padding: 25px;
+    position: relative;
+    top: 100px;
+}
+#div3 {
+    background-color:rgba(0,0, 255, 0.5) ;
+    border:black dotted 5px ;
+    padding: 25px;
+    margin: 250px;
+    position: relative;
+    top: 80px;
+}
+#content {
+    height: 617px;
+}
+
+footer {
+   
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #0f1111;
+    height: 60px;
+    color: aliceblue;
+
+
+}
+img {
+    height: 40px;
+    margin-right: 200px;
+    margin-bottom: 1px;
+    margin-left: 5px;
+    display: inline-block;
+}
+h3 {
+    display: inline-block;
+    text-align: center;
+    margin: 1px;
+}

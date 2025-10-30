@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0px;
+    color: white;
+}
+#div {
+    height: 60px;
+    background-color: #0f1111;
+    border: 3px solid #0f1111 ;
+}
+
+#logo {
+    font-size: 25px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f08804;
+}
+a {
+    border: #0f1111 solid 2px;
+    height: 25px;
+    font-size: 25px;
+    margin-right: 200px;
+    text-decoration: none;
+}
+#button2 {
+    background-color: #f08804;
+    color: white;
+    height: 25px;
+}
+#button1 {
+    color: black;
+    height: 25px;
+    
+}

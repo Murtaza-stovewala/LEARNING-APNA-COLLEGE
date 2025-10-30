@@ -1,0 +1,173 @@
+/* Flexbox
+Flexible Box Layout
+It is a one-dimensional layout method for arranging items in rows or columns
+display:flex; their is two direction 
+              main axis & cross axis */
+ body {
+    text-align: center;
+ }
+div {
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    border: black solid 2px;
+}
+#container1 {
+    height: 200px;
+    width: 800px;
+}
+#container2 {
+    height: 400px;
+    width: 800px;
+}
+
+.box {
+    height: 100px;
+    width: 100px;
+}
+.box1 {
+    height: 50px;
+    width: 50px;
+}
+
+
+/* Flexbox */
+
+
+#container1,#container2,#container3 {
+    display: flex;
+}
+
+
+/*Flexbox Direction
+It sets how flex items are placed in the flex container, along which axis and direction.
+flex-direction : row; (default)-->main axis:row left to right
+flex-direction : row-reverse;-->main axis:row right to left
+flex-direction : column;-->main axis:row up to down
+flex-direction : column-reverse;-->main axis:row down to up
+*/
+#container1 {
+    display: flex;
+    flex-direction: column;
+}
+#container2 {
+    display: flex;
+    flex-direction: column;
+    position:relative ;
+    left: 100px;
+}
+/* Flex Properties
+for Flex Container
+justify-content : alignment along the main axis.-->flex-start/flex-end/centre/space-evenly/space-around/space-between 
+flex-wrap : nowrap / wrap / wrap-reverse
+align-items : alignment along the cross axis.
+align-content : alignment of space between & around the content along cross-axis*/
+#container1 {
+    justify-content: flex-start
+}
+#box2 {
+    height: 150px;
+    width: 400px;
+    flex-grow: 1px;
+}
+#box1 {
+    flex-grow: 1px;
+}
+#container2 {
+    justify-content: space-between;
+}
+#container3 {
+    height: 600px;
+    width: 600px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap; 
+    align-items: flex-start;
+    /* align-content: flex-start */
+}
+.box2 {
+    height: 50px;
+    width: 150px;
+}
+#box12 {
+    height: 100px;
+}
+#box13 {
+    height: 50px;
+}
+#box14 {
+    height: 50px;
+}
+/* Flex Properties
+for Flex Item
+align-self : alignment of individual along the cross axis.
+flex-grow : how much a flex item will grow relative to the rest of the flex items if
+space is available
+flex-shrink : how much a flex item will shrink relative to the rest of the flex items if
+space is available */
+#box12{
+    align-self: flex-end;
+}
+/*____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________>*/
+/* Media Queries-->Help create a responsive website*/
+/*@media (width : 600px) {
+div {
+background-color : red;
+}
+}
+@media (min-width : 600px) {
+div {
+background-color : red;
+}
+}
+*/
+#lutput,#gupchup,#gunway {
+    height: 100px;
+    width: 100px;
+    background-color: lightpink;
+}
+@media (width : 600px) {
+    #lutput {
+        background-color: red;
+    }
+}
+@media (min-width : 600px) {
+    #gupchup {
+        background-color: aqua;
+    }
+}
+@media (max-width : 700px) {
+    #gunway {
+        background-color: gray;
+    }
+}
+main { width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#red,#yellow,#green {
+    height: 100px;
+    width: 100px;
+    background-color: grey;
+    margin: 1px;
+    border-radius: 25%;
+}
+@media (min-width : 450px) and (max-width : 650px) {
+    #red {
+        background-color: red;
+    }
+}
+@media (min-width : 650px) and (max-width : 750px) {
+    #green {
+        background-color: yellow;
+    }
+} 
+
+@media (min-width : 750px) and (max-width : 1000px) {
+    #yellow {
+        background-color: green;
+    }
+}

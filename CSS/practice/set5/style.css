@@ -1,0 +1,15 @@
+#nature {
+    background-color: aqua;
+    color: azure;
+    text-align: center;
+    
+    height: 100px;
+    width: 100px;
+    position: fixed;
+    right:0px;
+    top:0px;
+    background-image: url("nature.jpg");
+    background-size: cover;
+    padding: 25px;
+    border-radius: 10px;
+}

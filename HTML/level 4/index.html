@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body> 
+    <!--list in html-->
+    <header><h1>Fruit list unoredered
+    </h1></header>
+
+    <main>
+
+      <ul>
+     <li>apple</li>
+     <ul> 
+        <li>color: red</li>
+        <ul> 
+            <li>like:blood</li>
+         </ul>
+        <li>season: winters</li>
+     </ul>
+     <li>orrange</li>
+     <ul> 
+        <li>color: orrange</li>
+        <ul> 
+            <li>like:flower</li>
+         </ul>
+        <li>season: winters</li>
+     </ul>
+     <li>pineapple</li>
+     <ul> 
+        <li>color: brownish</li>
+        <ul> 
+            <li>like:tree trunk</li>
+         </ul>
+        <li>season: all</li>
+     </ul>
+     <li>mango</li>
+     <ul> 
+        <li>color: yellow</li>
+        <ul> 
+            <li>like:sun</li>
+         </ul>
+        <li>season: summers</li>
+     </ul>
+      </ul>
+    </main>
+
+    <footer> <h5>Nutrious</h5></footer>
+    <hr>
+    <header> 
+        <h1>vegetable list ordered</h1></header>
+        <main>
+            <ol>
+                <li>brinjal</li>
+                    <ol>
+                        <li>colour: Purple</li>
+                    </ol>
+                <li>coliflower</li>
+                <ol>
+                    <li>colour: Purple</li>
+                </ol>
+                <li>lady finger</li>
+                <ol>
+                    <li>colour: Purple</li>
+                </ol>
+            </ol>
+        </main>
+        <footer> <h5> everyday meal</h5></footer>
+        <hr>
+        <!--tables in html 
+            1<tr> table row
+            2<td> table data
+            3<th> table header
+            caption:
+            <caption></caption>
+            thead
+            <thead> to wrap head
+            tbody
+            <tbody> to wrap body
+            for merging header use
+            <th collspan="">
+            -->
+        <table>
+           <h2>
+            <caption>
+               <b><u>Price details</u></b> 
+            </caption>
+            <thead>
+             <tr>             
+                <th>
+                    Name
+                </th>
+                <th>
+                    price
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    mango
+                </td>
+                <td>
+                    50rs
+                </td>               
+            </tr>
+            <tr>              
+                <td>
+                    aplle
+                </td>
+                <td>
+                    30rs
+                </td>             
+            </tr>
+            <tr>               
+                <td>
+                    pine apple
+                </td>
+                <td>
+                    100rs
+                </td>            
+            </tr>
+            <tr>      
+                <td>
+                    orrange
+                </td>
+                <td>
+                    25rs
+                </td>
+            </tr>
+        </tbody>
+        </h2>
+        </table>
+        <hr>
+<!--forms in html most important
+signup/login/contact me
+<form> form content </form>-->
+<h3>REGISTRATION FORM</h3>
+<form action="/action.php">
+    <input type="text" placeholder="username">
+    <BR>
+    <input type="password" placeholder="password">
+    <BR>
+        <h5>SLECT YOUR CLASS</h5>
+    <label for="101">
+    <input type="radio" value="calss XI" name="class" id="101"> class XI
+    </label>
+    <BR>
+    <label for="102">
+    <input type="radio" value="calss XII" name="class"  id="102"> class XII
+    </label>
+    <BR>
+        <H5>SLECT YOUR FAVOURITE SUBJECT</H5>
+    <LABEL for="MATH">
+        <input type="checkbox" value="MATH" name="SUBJECT" id="101">MATH
+    </LABEL>
+    <BR>
+    <LABEL for="PHY">
+        <input type="checkbox" value="PHY" name="SUBJECT" id="102">PHY
+    </LABEL>
+    <BR>
+    <LABEL for="BIO">
+        <input type="checkbox" value="BIO" name="SUBJECT" id="103">BIO
+    </LABEL>
+    <BR>
+    <LABEL for="CHEM">
+        <input type="checkbox" value="CHEM" name="SUBJECT" id="104">CHEM
+    </LABEL>
+    <br>
+    <h5>PLEASE SELECT YOUR CITY </h5>
+    <select name="city">
+        <option value="delhi">Delhi</option>
+        <br>
+        <option value="pune">pune</option>
+        <br>
+        <option value="indore">indore</option>
+        <br>
+        <option value="mumbai">mubai</option>
+        <br>
+    </select>
+    <br>
+    <textarea name="feedback" id="101" placeholder="please give your feedback here" rows="5" ></textarea>
+    <BR>
+        <input type="submit" value="SUBMIT">
+</form>
+
+</body>
+</html>
